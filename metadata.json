@@ -1,0 +1,6 @@
+{
+  "name": "ShramSaathi",
+  "description": "ShramSaathi – Your Voice. Your Work. Your Rights. Voice-enabled wage diary, wage calculator, payment tracker, and workplace rights assistant for India's daily-wage workers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
